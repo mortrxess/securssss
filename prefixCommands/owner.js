@@ -12,7 +12,6 @@ const {
   SeparatorSpacingSize,
 } = require('discord.js');
 const { toggleUserInGroup, listGroup } = require('../utils/authManager');
-const { hasLevel } = require('../utils/checkAuth');
 
 module.exports = {
   name: 'owner',
@@ -67,3 +66,4 @@ return message.reply({ embeds: [embedss] });
             
   }
 };
+
